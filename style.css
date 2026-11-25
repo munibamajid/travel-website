@@ -1,4 +1,42 @@
+:root {
+    --bg: #faf6f1;
+    --text: #2b2118;
+    --accent: #8b5a2b;
+}
 *{
-    padding: 0%;
-    margin: 0%;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background: var(--bg);
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    background: var(--accent);
+
+}
+
+.logo{
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: var(--text);
+    text-decoration: none;
+}
+
+nav a{
+    text-decoration: none;
+    margin-left: 1.5rem;
+    color: var(--text);
+}
+nav a:hover{
+    color: var(--bg);
 }
