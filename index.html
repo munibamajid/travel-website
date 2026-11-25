@@ -4,49 +4,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Travel with Me</title>
+    <title>Bean &amp; Brew Coffee Shop</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <!-- header -->
-
     <header>
-        <nav>Navbar</nav>
+        <a href="#" class="logo">Bean &amp; Brew</a>
+        <nav>
+            <a href="#features">Why us</a>
+            <a href="#menu">Menu</a>
+            <a href="#visit">Visit</a>
+        </nav>
     </header>
 
-    <!-- main -->
     <main>
-        <div id="heroSection">
-            <h1>Travel with Me</h1>
-            <p>Lorem ipsum dolor sit amet.</p>
-        </div>
+        <section id="hero">
+            <h1>Great coffee. Calm space. Good work.</h1>
+            <p>Freshly roasted coffee and homemade pastries, in a quiet spot made for focus.</p>
+            <a class="button" href="#menu">See the menu</a>
+        </section>
 
+        <section id="features">
+            <h2>Why Bean &amp; Brew</h2>
+            <div class="features-grid">
+                <article>
+                    <h3>Fresh beans</h3>
+                    <p>Roasted every week.</p>
+                </article>
 
-        <div id="aboutSection">
-            <h1>Description</h1>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolorum voluptate neque commodi consequatur iste maxime earum itaque! Consequuntur inventore eius culpa totam similique. Aspernatur dignissimos delectus provident, ullam ratione rerum?</p>
-        </div>
+                <article>
+                    <h3>Quiet workspace</h3>
+                    <p>Plugs and tables made for laptops.</p>
+                </article>
 
-        <div class="destination">
-            <img src="" alt="">
-            <img src="" alt="">
-            <img src="" alt="">
-            <img src="" alt="">
-        </div>
+                <article>
+                    <h3>Fast Wi-Fi</h3>
+                    <p>Free for all customers</p>
+                </article>
+            </div>
+        </section>
 
-        <div class="imgGallery">
-            <img src="" alt="">
-            <img src="" alt="">
-            <img src="" alt="">
-            <img src="" alt="">
-            <img src="" alt="">
-            <img src="" alt="">
-        </div>
+        <section id="menu">
+            <h2>Menu</h2>
+            <table>
+                <tr>
+                    <th>Items</th>
+                    <th>Price</th>
+                </tr>
+                <tr>
+                    <td>Espresso</td>
+                    <td>$5</td>
+                </tr>
+                <tr>
+                    <td>Latte</td>
+                    <td>$4</td>
+                </tr>
+
+                <tr>
+                    <td>Cold Brew</td>
+                    <td>$4</td>
+                </tr>
+
+                <tr>
+                    <td>Croissant</td>
+                    <td>$5</td>
+                </tr>
+
+                <tr>
+                    <td>Cheesecake</td>
+                    <td>$6</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="cta" id="visit">
+            <h2>Visit us today</h2>
+            <a class="button" href="#">Get directions</a>
+        </section>
     </main>
 
-    <!-- footer -->
-    <footer></footer>
+    <footer>
+        <p>Address <span>12 Main Street</span></p>
+        <p>Opening hours <span>Mon to Fri, 8am to 6pm</span></p>
+        <p>&copy; 2026 Bean &amp; Brew</p>
+    </footer>
+
 </body>
 
 </html>
